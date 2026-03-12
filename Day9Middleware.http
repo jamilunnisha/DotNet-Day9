@@ -1,0 +1,6 @@
+@Day9Middleware_HostAddress = http://localhost:5220
+
+GET {{Day9Middleware_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
